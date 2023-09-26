@@ -12,8 +12,8 @@ Make sure you have downloaded and installed the latest version of NodeJS and NPM
 
 To develop locally, fork the Techno Event Management repository and clone it in your local machine. This repo is a mono repo managed using Turborepo. The package manager used to install and link dependencies must be [PNPM](https://pnpm.io).
 
-1. Copy the .env.example file in web-client to .env.local
-1. Copy the .env.example file in core to .env
+1. Copy the `.env.example` file in `web-client` to `.env.local`
+1. Copy the `.env.example` file in `core` to `.env`
 1. Run `pnpm i` in the root folder.
 1. Run `pnpm run dev` in the root folder.
 

@@ -1,6 +1,6 @@
 # Overview
 The entire application has a few core entities that describe events and participants.
-Organizations are at the top of the hierarchy in the entire application. Every other entity is owned by organizations. Organizations can create Events. participants can register for events. Participants can be given many attributes and extras which can vary from event to event.
+Organizations are at the top of the hierarchy in the entire application. Every other entity is owned by organizations. Organizations can create Events. Participants can register for events. Participants can be given many attributes and extras which can vary from event to event.
 
 ## Organization
 Organizations are described by their names. Organizations can invite users to work under them by sending them an email. These users will be able to manage everything about events.
